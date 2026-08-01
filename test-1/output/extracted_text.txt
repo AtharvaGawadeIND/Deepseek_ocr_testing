@@ -1,0 +1,171 @@
+===== PAGE 1 =====
+
+# Object Oriented Programming  
+**Q.S Paper**
+
+## Q.1
+
+In **Object Oriented Programming (OOP)**, inheritance is a concept that allows a class to acquire properties and behaviours from another class. We can create a new class from an existing class. It promotes code reusability and better organisation.
+
+The types of inheritance are:
+
+- Single inheritance - Here, a subclass is derived from only one super class. It inherits the properties and behaviour of a single-parent class. It is also known as simple inheritance.
+
+- Multilevel inheritance - Here, a derived class will be inheriting, at a base class and the derived class also acts as the base class for other classes.
+
+- Hierarchical Inheritance - Here, more than one subclass is inherited from a single base class, that is, more than one derived class is created from a single base class.  
+  Eg.: Cars & buses both are vehicles.
+
+- Multiple inheritance - Here, one class
+
+===== PAGE 2 =====
+
+can have more than one super class  
+and inherit features from all parent  
+classes.
+
+- **Hybrid inheritance** - In Java we can  
+achieve hybrid inheritance only through  
+interfaces if we want to involve  
+multiple inheritance to implement hybrid  
+inheritance.
+
+### 8.2 Object Oriented Programming (OOP) is a  
+programming paradigm based on the concepts  
+of objects that contain data (fields) and  
+methods (methods).  
+
+It is used for the following:  
+- Improve code reusability  
+- Enhance maintainability and scalability  
+- Make programs easier to manage and understand  
+- Closely models real-world entities  
+
+### Characteristics of OOP
+
+Classes:  
+- It is the blueprint or template  
+  used to create objects.  
+- It defines the  
+  properties (data) and behaviors (methods).  
+- That objects of that class will have.  
+- Object:  
+  - It is an instance of a class  
+  that represents a real-world entity.  
+- It is used to access the variables and  
+  methods defined inside a class.
+
+===== PAGE 3 =====
+
+The four pillars of OOP are:
+
+i- Inheritance: It allows a class (subclass or derived class) to inherit the properties and behaviors of another class (superclass or base class).
+
+ii- Polymorphism: It allows objects of different classes to be treated as objects of a common base class.
+
+iii- Encapsulation: It is the bundling of data (attributes) and methods (functions) that operate on the data into a single unit known as a class. We use access modifiers (public, private, protected) to control access to the attributes and methods.
+
+iv. Abstraction: It the hiding of complex code/functions while exposing only the essential parts. Abstract classes and interfaces are used to achieve abstraction.
+
+Q.3 Polyomorphism is one of the fundamental concepts of OOP that allows a single entity to take multiple forms, it enables the same method or interface to behave differently depending on the object involved. It allows the same method to exhibit different behaviours.
+
+===== PAGE 4 =====
+
+# Types of Polymorphism
+
+i) **Compile-time polymorphism** — It is also known as static polymorphism and occurs when the method to be executed is determined during compilation.
+
+Method Overloading:  
+It allows multiple methods with same name but different parameters lists within the same class.
+
+Eg.  
+
+class Helper {
+    static int Multiply (int a, int b) {
+    return a * b;
+    }
+}
+
+static double multiply (double a, double b) {
+    return a * b;
+}
+
+Class Main {  
+public static void main (String [] args) {
+    System.out.println(Helper.Multiply(2.4));
+    System.out.println(Helper.Multiply(5.8, 6.3));
+}
+}
+
+ii) **Runtime polymorphism** — Secures when method is resolved during program execution.
+
+===== PAGE 5 =====
+
+Method overriding - occurs when a subclass provides its own implementation of a method already defined in its superclass.
+
+Eg.
+class Parent {
+    void Print() {}
+}
+
+System.out.printIn("parent class");
+
+class Subclass1 extends Parent {
+    void Print() {}
+    System.out.println("subclass 1");
+}
+
+class Subclass2 extends Parent {
+    void Print() {}
+    System.out.println("subclass 2");
+}
+
+Class Main {
+    public static void main(String[] args) {
+    Parent a;
+    a = new Subclass1();
+    a.Print();
+    a = new Subclass2();
+    a.Print();
+    }
+}
+
+A.4 Class: A class is a blueprint that defines data and behaviour for objects objects.
+
+===== PAGE 6 =====
+
+4t groups related fields and methods in a single unit. Memory for instance members is allocated when an object is created, while static members are allocated when the class is loaded in memory.
+
+Example: Dog is a class, and Tommy is an object of that class,
+
+Objects: - An object is an instance of a class created to access its data and operations. Each object holds its own state.
+
+Eg: -
+
+class Car {
+    String brand, color;
+}
+
+Car(String carBrand, String carColor) {
+    brand = carBrand;
+    color = carColor;
+}
+
+void drive() {
+    System.out.println("The" + color + 66) +
+    "brand + " is driving.");
+}
+
+===== PAGE 7 =====
+
+public class Main {
+    public static void main(String args) {
+    }
+
+    Car car1 = new Car("Toyota", "Red");
+    Car car2 = new Car("Tesla", "White");
+
+    car1.drive();
+    car2.drive();
+}
+

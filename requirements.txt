@@ -1,0 +1,11 @@
+# Core (required for every mode: grounded, whole_page, lines)
+pymupdf>=1.24.0        # imported as `fitz` — renders PDF pages to images
+pillow>=10.0.0         # image loading, cropping, resizing, drawing boxes/labels
+numpy>=1.24.0          # array handling for doctr line detection
+requests>=2.31.0       # talks to the local Ollama HTTP API
+
+# Only required if you use CONFIG["mode"] = "lines"
+# (doctr's line detector runs on torch; skip these two if you only
+# ever use "grounded" or "whole_page" mode)
+torch>=2.0.0
+python-doctr[torch]>=0.8.0

@@ -1,0 +1,211 @@
+===== PAGE 1 =====
+
+sub_title[[152, 17, 942, 70]]
+Object Oriented Programming @- S Paper 
+
+text[[41, 135, 100, 177]]
+δ.1 
+
+text[[137, 103, 951, 312]]
+In Object Oriented Programming (OOP), inheritance is a concept that allows a class to acquire properties and behaviours from another class. We can create a new class from an existing class. It promotes code reusability and better organisation. 
+
+text[[137, 333, 710, 376]]
+The types of inheritance are: 
+
+text[[135, 386, 951, 547]]
+- Single inheritance - Here, a subclass is derived from only one super class. It inherits the properties and behaviour of a single-parent class. It is also known as simple inheritance. 
+
+text[[129, 563, 949, 693]]
+- Multilevel inheritance - Here, a derived class will be inheriting, at a base class and the derived class also acts as the base class for other classes. 
+
+text[[125, 711, 945, 848]]
+- Hierarchical Inheritance - Here, more than one subclass is inherited from a single base class, that is, more than one derived class is created from a single base class. 
+
+equation[[135, 845, 931, 892]]
+\[ \text{Eq.} \quad \text{Cars & buses both are vehicles} \]
+
+text[[125, 908, 949, 953]]
+- Multiple inheritance - Here, one class
+
+===== PAGE 2 =====
+
+text[[125, 60, 905, 156]]
+can have more than one super class and inherit features from all parent classes.
+
+text[[127, 177, 951, 328]]
+- **Hybrid inheritance** - In Java we can achieve hybrid inheritance only through interfaces if we want to involve multiple inheritance to implement hybrid inheritance. 
+
+sub_title[[42, 351, 1000, 630]]
+## Q.2 Object Oriented Programming (OOP) is a programming paradigm based on the concepts of objects that contain data (fields) and of objects that behaviour (methods).
+It is used for the following:
+- Improve code reusability
+- Enhance maintainability and scalability
+- Make programs easier to manage and understand
+- Closely models real-world entities 
+
+sub_title[[135, 647, 580, 680]]
+### Characteristics of OOP - 
+
+text[[133, 700, 945, 959]]
+Class: It is the blueprint or template used to create objects. It defines the properties (data) and behaviours (methods) that objects of that class will have.
+Object: It is an instance of a class that represents a real-world entity.
+It is used to access the variables and methods defined inside a class.
+
+===== PAGE 3 =====
+
+text[[99, 81, 666, 128]]
+The four pillars of osp area: 
+
+text[[92, 138, 938, 265]]
+i- Inheritance: It allows a class (subclass or derived class) to inherit the properties and behaviors of another class (superclass or base class). 
+
+text[[90, 288, 939, 387]]
+ii. Polymorphism: It allows objects of different classes to be treated as objects of a common base class. 
+
+text[[92, 408, 974, 580]]
+iii- Encapsulation: It is the bundling of data (attributes) and methods (functions) that operate on the data into a single unit known as a class. We use access modifiers (public, private, protected) to control access to the attributes and methods. 
+
+text[[92, 600, 938, 732]]
+iv. Abstraction: It is the hiding of complex code/functions while exposing only the essential parts. Abstract classes and interfaces are used to achieve abstraction. 
+
+text[[30, 754, 981, 952]]
+Q.3 Polyomorphism is one of the fundamental concepts of osp that allows a single entity to take multiple forms. It enables the same method or interface to behave different differently depending on the object involved. It allows the same method to exhibit different behaviours.
+
+===== PAGE 4 =====
+
+title[[118, 48, 600, 97]]
+Types of Polymorphism: 
+
+text[[114, 105, 962, 240]]
+i) Compile-time polymorphism - It is also known as static polymorphism and occurs when the method to be executed is determined during compilation. 
+
+text[[112, 260, 940, 390]]
+Method Overloading: It allows multiple methods with same name but different parameters lists within the same class. 
+
+text[[114, 391, 209, 419]]
+Eg. 
+
+text[[234, 416, 528, 450]]
+class Helper { 
+
+text[[236, 444, 860, 504]]
+static int Multiply (int a, int b) {
+    return a * b;
+}
+
+text[[232, 519, 866, 577]]
+static double multiply (double a, double b)
+return a * b; 
+
+text[[230, 593, 863, 650]]
+Class Main { 
+public static void main (String [] args) {
+} 
+
+text[[218, 735, 962, 821]]
+System.out.println (Helper. Multiply(2,4));
+System.out.println (Helper. Multiply(5.8,6.3));
+
+text[[108, 888, 960, 979]]
+ii) Runtime polymorphism - Secures when method is resolved during program execution.
+
+===== PAGE 5 =====
+
+text[[100, 95, 999, 209]]
+Method overriding - occurs when a subclass provides its own implementation of a method already defined in its superclass.
+Eg.
+
+text[[103, 206, 500, 245]]
+class Parent {}
+
+text[[163, 243, 432, 275]]
+void Print() {}
+
+text[[168, 273, 999, 330]]
+System.out.printIn("parent class");
+
+text[[103, 325, 1002, 376]]
+class Subclass1 extends Parent {}
+
+text[[167, 371, 500, 403]]
+void Print() {}
+
+text[[168, 400, 999, 456]]
+System.out.printIn("subclass 1");
+
+text[[103, 450, 1003, 503]]
+class Subclass2 extends Parent {}
+
+text[[167, 498, 500, 530]]
+void Print() {}
+
+text[[168, 527, 999, 583]]
+System.out.printIn("subclass 2");
+
+text[[103, 577, 1003, 630]]
+}
+
+text[[167, 625, 500, 657]]
+Class Main {}
+
+text[[168, 654, 999, 710]]
+public static void main(String[] args) {
+
+text[[228, 714, 1003, 770]]
+Parent a;
+a = new Subclass1();
+a.Print();
+
+text[[227, 766, 666, 799]]
+a = new Subclass2();
+a.Print();
+
+===== PAGE 6 =====
+
+text[[91, 60, 970, 275]]
+At groups related fields and methods in a single unit. Memory for instance members is allocated when an object is created, while static members are allocated when the class is loaded in memory.
+
+Example: Dog is a class, and Tommy is an object of that class,
+
+text[[91, 355, 970, 490]]
+Objects: - An object is an instance of a class created to access its data and operations. Each object holds its own state.
+? 
+
+text[[93, 522, 200, 555]]
+Eq.: 
+
+text[[125, 576, 405, 615]]
+class Car {
+}
+
+text[[175, 612, 572, 650]]
+String head and color;
+
+text[[185, 668, 870, 718]]
+Car(String carBrand, String carColor) {
+    head = carBrand;
+    color = carColor;
+}
+
+text[[187, 810, 920, 901]]
+System.out.println("The" + color + " is driving.");
+}
+
+===== PAGE 7 =====
+
+text[[126, 108, 999, 251]]
+public class Main {
+    public static void main(String [] args) {
+
+equation[[157, 310, 997, 456]]
+\[Car\ car1 = new Car("a Toyota", "a Red"),\]
+
+equation[[159, 425, 999, 527]]
+\[Car\ car2 = new Car("a Tesla", "a White");\]
+
+text[[160, 569, 530, 647]]
+car1. advise ();
+
+text[[161, 639, 529, 715]]
+car2. advise () ;
+

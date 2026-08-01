@@ -1,0 +1,29 @@
+text[[65, 28, 433, 70]]
+21./ Supervised learning 73 
+
+text[[106, 56, 910, 202]]
+- modeling of the and dependencies between the prediction output and prediction input and get the result, the future data will be following the old result.
+- human is a teacher, it's provide the training data for the input and prediction input and output 
+
+text[[65, 234, 841, 300]]
+22. / Elucidate any 2 challenges of Machine learning 
+
+text[[98, 266, 900, 460]]
+1. Difficult to find the dataset that give accurate solution to the problem. It means that based on my experience, dataset is everywhere but finding the right dataset to our current problem is really hard sometime the accuracy is low. 
+
+text[[104, 450, 952, 671]]
+e. Some prediction need to depends on the others vector. For example: Amazon Online Direction, we need can do the prediction but we couldn't get exact data of human interest or their favourite things so the accuracy is quite not correct. 
+
+text[[108, 644, 954, 708]]
+5. Finding the technique to predict on our problems 
+
+text[[80, 700, 985, 821]]
+23./ Data pre-processing is a way or technique to study and filtering machine learning algorithms transform raw data into the format that the computer can understand 
+
+text[[78, 817, 874, 978]]
+52). Name few hyperparameters of machine learning.
+- learning=2
+- Moment temp-pattern=6
+* n estimator
+- rmsE
+- r2 score
