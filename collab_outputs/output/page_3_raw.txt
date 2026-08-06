@@ -1,0 +1,19 @@
+3. Complexity analysis is the process of measuring the efficiency of an algorithm. It tells us how much time and memory an algorithm requires as the size of the input increases. It is used to compare different algorithm and determine which one is better for a specific task. 
+
+
+Types of complexity 
+
+
+The two main types of complexity are 
+
+
+1) Time Complexity 
+
+
+Time complexity measures the amount of time taken by an algorithm to complete its execution. It describes how the running time increases as the input size increases. 
+
+
+2) Space Complexity 
+
+
+Space complexity measures the amount of memory used by an algorithm during execution. It includes memory used for variables, data structures, recursion and temporary storage. Some algorithms need extra memory to work efficiently, while others use very little additional memory.

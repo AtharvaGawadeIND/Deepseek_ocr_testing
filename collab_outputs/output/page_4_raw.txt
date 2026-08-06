@@ -1,0 +1,31 @@
+4. Array 
+
+
+An array is a linear data structure that stores elements of the same data type in contiguous memory locations. Each element can be accessed directly using an index number. Arrays are very useful when we need fast access to elements by position. 
+
+
+Features 
+
+
+- Elements are stored in continuous memory location.
+- All elements must be of same type.
+- Accessing an element is fast because of indexing.
+- Insertion and deletion in the middle may be costly because shifting is required. 
+
+
+Linked List 
+
+
+A linked list is a linear data structure made up of nodes. Each node contains two parts. 
+
+
+- **Data**: The actual value.
+- **Link/pointer**: A reference to the next node. Unlike arrays, linked list nodes are not stored in contiguous memory location. Instead, they are connected using link. 
+
+
+Features 
+
+
+- **Memory is not required to be contiguous.**
+- **Size can grow or shrink dynamically.**
+- **Insertion and deletion are easier than in arrays.**

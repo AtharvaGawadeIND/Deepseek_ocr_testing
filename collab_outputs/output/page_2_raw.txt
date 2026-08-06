@@ -1,0 +1,25 @@
+result of the computation or solution
+to the problem 
+
+
+3. Finiteness 
+
+
+An algorithm must end after an finite
+number of steps. It should not run
+forever 
+
+
+4. Definiteness 
+
+
+Each step of the algorithm should be
+clear, precise and unambiguous. There should be
+no confusion about what to do next. 
+
+
+5. Correctness 
+
+
+The algorithm should always give the correct result
+for valid input.
